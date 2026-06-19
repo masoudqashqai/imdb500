@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated output
+output.csv
+output.json
+output.xlsx
+*.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
